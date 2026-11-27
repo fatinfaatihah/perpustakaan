@@ -1,0 +1,120 @@
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f4f6fb;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    max-width: 500px;
+    margin: 50px auto;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+    padding: 32px 36px 28px 36px;
+}
+
+h2 {
+    text-align: center;
+    color: #2d3a4b;
+    margin-bottom: 28px;
+}
+
+form label {
+    display: block;
+    margin-bottom: 7px;
+    color: #374151;
+    font-weight: 500;
+}
+
+form input[type="text"],
+form input[type="number"] {
+    width: 100%;
+    padding: 10px 12px;
+    margin-bottom: 18px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 16px;
+    background: #f9fbff;
+    transition: border 0.2s;
+}
+
+form input[type="text"]:focus,
+form input[type="number"]:focus {
+    border: 1.5px solid #4f8cff;
+    outline: none;
+    background: #fff;
+}
+/* Styling untuk dropdown select agar seragam dengan input */
+form select {
+    width: 100%;
+    padding: 10px 12px;
+    margin-bottom: 18px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 16px;
+    background: #f9fbff;
+    color: #374151;
+    cursor: pointer;
+    transition: border 0.2s, box-shadow 0.2s;
+    /* Menghilangkan panah bawaan browser agar bisa dicustom */
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    /* Menambahkan panah custom yang rapi */
+    background-image: url("data:image/svg+xml;utf8,<svg fill='%234f8cff' height='24' viewBox='0 0 24 24' width='24' xmlns='http://www.w3.org/2000/svg'><path d='M7 10l5 5 5-5z'/></svg>");
+    background-repeat: no-repeat;
+    background-position: right 10px center;
+    background-size: 18px;
+}
+
+/* Efek saat select diklik / fokus */
+form select:focus {
+    border: 1.5px solid #4f8cff;
+    outline: none;
+    background-color: #fff;
+    box-shadow: 0 0 0 3px rgba(79, 140, 255, 0.15);
+}
+
+.form-actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 10px;
+}
+
+.btn {
+    background: linear-gradient(90deg, #4f8cff 60%, #2563eb 100%);
+    color: #fff;
+    padding: 10px 22px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background 0.2s, box-shadow 0.2s;
+    box-shadow: 0 2px 8px rgba(79, 140, 255, 0.08);
+}
+
+.btn:hover {
+    background: linear-gradient(90deg, #2563eb 60%, #4f8cff 100%);
+    box-shadow: 0 4px 16px rgba(79, 140, 255, 0.15);
+}
+
+.back-link {
+    color: #4f8cff;
+    text-decoration: none;
+    font-size: 15px;
+    margin-left: 8px;
+    transition: color 0.2s;
+}
+
+.back-link:hover {
+    color: #2563eb;
+}
+
+@media (max-width: 600px) {
+    .container {
+        padding: 16px 4px 16px 4px;
+    }
+}
